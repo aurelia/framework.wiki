@@ -1,0 +1,1 @@
+This is a place for the Aurelia community to dream....about tooling. If you could have a development environment for building Aurelia apps...what would that look like? What features do you want most? What couldn't you live without?
