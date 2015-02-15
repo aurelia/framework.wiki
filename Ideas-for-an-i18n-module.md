@@ -15,7 +15,9 @@ Just add your thoughts down here and try to categorize them. Also add different 
 * translation
 * number formats (separators, etc)
 * dates
-* currency 
+* currency
+* pluralization
+* placeholders --> `Hello {name}!`
 
 # Aurelia specific features
 * Translation via code (e.g. `i18n.tr('KEY') --> returns translated version`)
