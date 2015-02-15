@@ -13,8 +13,9 @@ Just add your thoughts down here and try to categorize them. Also add different 
 
 # Features
 * translation
-* number formats
+* number formats (separators, etc)
 * dates
+* currency 
 
 # Aurelia specific features
 * Translation via code (e.g. `i18n.tr('KEY') --> returns translated version`)
