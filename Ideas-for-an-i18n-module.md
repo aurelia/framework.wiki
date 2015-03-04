@@ -18,7 +18,7 @@ Just add your thoughts down here and try to categorize them. Also add different 
 * currency
 * pluralization
 * placeholders --> `Hello {name}!`
-* Route generation (prefix all routes with the language except the default langauge)
+* Route generation (prefix all routes with the language except routes for the default language)
 * Route localization (`http://aurelia.io/#welcome` vs `http://aurelia.io/#bienvenue` vs `http://aurelia.io/#dobro-pozhalovat`)
 * User locale detection
 
