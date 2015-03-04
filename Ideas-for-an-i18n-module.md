@@ -35,4 +35,4 @@ Just add your thoughts down here and try to categorize them. Also add different 
 * Caching of i18n variables to local storage or other means (perhaps a general caching system can be used here, not only for i18n variables ex: `aurelia.cache(key,value,lang)`)
 
 # Editing Translations
-* The application can be put in edit mode where editable text will be highlighted and clickable to edit in various languages, maybe similar to [createjs](http://createjs.org/) using RDFa tags
+* The application can be put in edit mode where editable text will be highlighted and clickable to edit in various languages, maybe similar to [createjs](http://createjs.org/) using RDFa attributes
