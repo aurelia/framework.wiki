@@ -18,15 +18,21 @@ Just add your thoughts down here and try to categorize them. Also add different 
 * currency
 * pluralization
 * placeholders --> `Hello {name}!`
+* Route generation (prefix all routes with the language except the default langauge)
+* User locale detection
 
 # Aurelia specific features
 * Translation via code (e.g. `i18n.tr('KEY') --> returns translated version`)
 * Filters aka ValueConverters for declarative translations
-* live-switch of current language
-* default widgets --> e.g. Flag list, DatePicker, ...
+* Live-switch of current language
+* Default widgets --> e.g. Flag list, DatePicker, Validator ...
 
 # Resource location
-* local files (e.g. JSON, or PO files)
-* load via Ajax from Backend --> define a specific interface
-* in code setup --> e.g. if you render the translations into the index.html from the backend
-* resource file bundles
+* Local files (e.g. JSON, or PO files)
+* Load via Ajax from Backend --> define a specific interface
+* In code setup --> e.g. if you render the translations into the index.html from the backend
+* Resource file bundles
+* Caching of i18n variables to local storage or other means (perhaps a general caching system can be used here, not only for i18n variables ex: `aurelia.cache(key,value,lang)`)
+
+# Editing Translations
+* The application can be put in edit mode where editable text will be highlighted and clickable to edit in various languages, maybe similar to [createjs](http://createjs.org/) using RDFa tags
