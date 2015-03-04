@@ -37,3 +37,4 @@ Just add your thoughts down here and try to categorize them. Also add different 
 
 # Editing Translations
 * The application can be put in edit mode where editable text will be highlighted and clickable to edit in various languages, maybe similar to [createjs](http://createjs.org/) using RDFa attributes
+* cache changes in case backend server is unresponsive (to avoid losing changes, can be synched later)
