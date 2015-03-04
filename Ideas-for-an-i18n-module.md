@@ -29,7 +29,7 @@ Just add your thoughts down here and try to categorize them. Also add different 
 * Default widgets --> e.g. Flag list, DatePicker, Validator ...
 
 # Resource location
-* Local files (e.g. JSON, or PO files)
+* Local files (e.g. JSON, [xliff](http://en.wikipedia.org/wiki/XLIFF), or PO files)
 * Load via Ajax from Backend --> define a specific interface
 * In code setup --> e.g. if you render the translations into the index.html from the backend
 * Resource file bundles
