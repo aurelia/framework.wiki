@@ -1,6 +1,9 @@
 Lets gather here some ideas how we'd like to structure an [I18N](http://en.wikipedia.org/wiki/Internationalization_and_localization) module for use in Aurelia.
 Just add your thoughts down here and try to categorize them. Also add different options if you can think of them
 
+# Example
+Here is a first example to start work with I18N support. This way we can see what works and where problems might occur. https://github.com/zewa666/aurelia-i18next
+
 # General Development
 * Use an existing module (e.g. [i18next.com](http://i18next.com/))
 * Custom module but built using small helper modules (e.g. [MomentJS](http://momentjs.com/) for Dates, [Intl. API](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl) for Number/Date formats)
