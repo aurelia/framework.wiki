@@ -4,6 +4,9 @@ Just add your thoughts down here and try to categorize them. Also add different 
 # Example
 Here is a first example to start work with I18N support. This way we can see what works and where problems might occur. https://github.com/zewa666/aurelia-i18next
 
+The example now includes additional tests to verify whether the features listed below can be achieved with the current approach.
+Additionally the Intl. API is going to be used, alongside a Polyfill if needed, for Number- and Date-Formats
+
 # General Development
 * Use an existing module (e.g. [i18next.com](http://i18next.com/))
 * Custom module but built using small helper modules (e.g. [MomentJS](http://momentjs.com/) for Dates, [Intl. API](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl) for Number/Date formats)
