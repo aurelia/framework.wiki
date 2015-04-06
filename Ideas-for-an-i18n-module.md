@@ -27,6 +27,7 @@ Additionally the Intl. API is going to be used, alongside a Polyfill if needed, 
 * Route generation (prefix all routes with the language except routes for the default language)
 * Route localization (`http://aurelia.io/#welcome` vs `http://aurelia.io/#bienvenue` vs `http://aurelia.io/#dobro-pozhalovat`)
 * User locale detection
+* relative time (x days ago, in x days)
 
 # Aurelia specific features
 * Translation via code (e.g. `i18n.tr('KEY') --> returns translated version`)
