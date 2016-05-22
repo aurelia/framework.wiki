@@ -25,3 +25,7 @@ Pressing tab in a code editor generally inserts whitespace where the cursor is, 
 * Go to definition
 * Find all references
 * 100% reliable intellisense
+
+### Webstorm support
+* Syntax
+* Debugging ??
